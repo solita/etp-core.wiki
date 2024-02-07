@@ -1,3 +1,5 @@
+# This documentation wiki has moved. The up-to-date documentation can be found at https://github.com/solita/ara-etp/wiki.
+
 This page documents the data layout for sending an Energiatodistus 2018 draft into Energiatodistusrekisteri over the [External API](https://github.com/solita/etp-core/wiki/Ulkoinen-energiatodistusrajapinta)
 
 # Skeema
