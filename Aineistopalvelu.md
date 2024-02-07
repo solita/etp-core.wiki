@@ -1,3 +1,5 @@
+# Dokumentaatio on muuttanut. Ajantasainen dokumentaatio löytyy osoitteesta https://github.com/solita/ara-etp/wiki.
+
 ARA [Energiatodistusrekisterin](https://energiatodistusrekisteri.fi/) aineistopalvelu tarjoaa rajapinnan energiatodistusten tietojen hakemiseen koneluettavassa muodossa.
 
 
