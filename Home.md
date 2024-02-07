@@ -1,1 +1,1 @@
-Welcome to the etp-core wiki!
+This documentation wiki has moved. The up-to-date documentation can be found at https://github.com/solita/ara-etp/wiki.
