@@ -1,3 +1,5 @@
+# Dokumentaatio on muuttanut. Ajantasainen dokumentaatio löytyy osoitteesta https://github.com/solita/ara-etp/wiki.
+
 Tila-id:
 | id | name            |
 |----|-----------------|
